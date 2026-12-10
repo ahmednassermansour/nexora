@@ -16,7 +16,7 @@ function brand(): array
             'tagline'   => 'IT infrastructure and cybersecurity delivery',
             'currency'  => 'EGP',
             'repo_url'  => 'https://github.com/ahmednassermansour/nexora', // filled in once the repository exists
-            'site_url'  => '', // filled in once the demo is deployed
+            'site_url'  => 'https://ahmedismailclinicdemo.42web.io/nexora/', // filled in once the demo is deployed
         ];
     }
     return $brand;
